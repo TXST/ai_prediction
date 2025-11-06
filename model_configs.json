@@ -1,0 +1,97 @@
+{
+  "baseline_configs": {
+    "COD": {
+      "sequence_length": 14,
+      "hidden_size": 128,
+      "dropout": 0.3,
+      "learning_rate": 0.001,
+      "scaler_type": "robust"
+    },
+    "PH": {
+      "sequence_length": 7,
+      "hidden_size": 64,
+      "dropout": 0.2,
+      "learning_rate": 0.002,
+      "scaler_type": "standard"
+    },
+    "氨氮": {
+      "sequence_length": 12,
+      "hidden_size": 96,
+      "dropout": 0.3,
+      "learning_rate": 0.0015,
+      "scaler_type": "robust"
+    },
+    "NTU": {
+      "sequence_length": 28,
+      "hidden_size": 256,
+      "dropout": 0.4,
+      "learning_rate": 0.0005,
+      "scaler_type": "robust"
+    },
+    "电导率": {
+      "sequence_length": 14,
+      "hidden_size": 128,
+      "dropout": 0.3,
+      "learning_rate": 0.001,
+      "scaler_type": "standard"
+    }
+  },
+  "optimized_configs": {
+    "COD": {
+      "sequence_length": 14,
+      "hidden_size": 128,
+      "num_layers": 1,
+      "dropout": 0.5,
+      "learning_rate": 0.001,
+      "batch_size": 8,
+      "weight_decay": 0.001,
+      "scaler_type": "robust"
+    },
+    "PH": {
+      "sequence_length": 7,
+      "hidden_size": 96,
+      "num_layers": 3,
+      "dropout": 0.3,
+      "learning_rate": 0.005,
+      "batch_size": 32,
+      "weight_decay": 0.001,
+      "scaler_type": "standard"
+    },
+    "氨氮": {
+      "sequence_length": 12,
+      "hidden_size": 96,
+      "num_layers": 1,
+      "dropout": 0.5,
+      "learning_rate": 0.001,
+      "batch_size": 8,
+      "weight_decay": 0.001,
+      "scaler_type": "standard"
+    },
+    "NTU": {
+      "sequence_length": 21,
+      "hidden_size": 256,
+      "num_layers": 1,
+      "dropout": 0.3,
+      "learning_rate": 0.001,
+      "batch_size": 32,
+      "weight_decay": 0.001,
+      "scaler_type": "standard"
+    },
+    "电导率": {
+      "sequence_length": 14,
+      "hidden_size": 96,
+      "num_layers": 3,
+      "dropout": 0.1,
+      "learning_rate": 0.002,
+      "batch_size": 8,
+      "weight_decay": 0.001,
+      "scaler_type": "standard"
+    }
+  },
+  "common_params": {
+    "num_layers": 2,
+    "batch_size": 16,
+    "epochs": 200,
+    "patience": 30
+  }
+}

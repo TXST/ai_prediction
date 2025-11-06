@@ -1,0 +1,12 @@
+dust_solution：装车站数值预测（包含几种配置），但无法泛化
+
+fixed_final_binary_trend_prediction：装车站趋势预测，也无法泛化
+
+corrected_mixed_sites_trend_prediction:
+混合站点趋势预测，混合训练数据，分站点预测，
+数据少的被吃了，数据多的剩一些测试集，除了装车站，其它的效果都不错
+————最终采用
+
+train_and_save_no_onehot_model:
+注意！带独热码的模型无法用于实时数据推理（单条实时数据无法提供独热码），
+所以后面把独热码去掉了，用于部署推理

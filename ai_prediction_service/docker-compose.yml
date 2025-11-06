@@ -1,0 +1,69 @@
+version: '3.8'
+
+services:
+  zookeeper:
+    image: confluentinc/cp-zookeeper:7.4.0
+    hostname: zookeeper
+    container_name: zookeeper
+    ports:
+      - "2181:2181"
+    environment:
+      ZOOKEEPER_CLIENT_PORT: 2181
+      ZOOKEEPER_TICK_TIME: 2000
+
+  kafka:
+    image: confluentinc/cp-kafka:7.4.0
+    hostname: kafka
+    container_name: kafka
+    depends_on:
+      - zookeeper
+    ports:
+      - "9092:9092"
+      - "9101:9101"
+    environment:
+      KAFKA_BROKER_ID: 1
+      KAFKA_ZOOKEEPER_CONNECT: 'zookeeper:2181'
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: PLAINTEXT:PLAINTEXT,PLAINTEXT_HOST:PLAINTEXT
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:29092,PLAINTEXT_HOST://localhost:9092
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
+      KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 1
+      KAFKA_GROUP_INITIAL_REBALANCE_DELAY_MS: 0
+      KAFKA_JMX_PORT: 9101
+      KAFKA_JMX_HOSTNAME: localhost
+
+  ai-prediction-service:
+    build: .
+    container_name: ai-prediction-service
+    depends_on:
+      - kafka
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./models:/app/models
+      - ./config:/app/config
+      - ./data:/app/data
+      - ./logs:/app/logs
+    environment:
+      - KAFKA_BOOTSTRAP_SERVERS=kafka:29092
+    restart: unless-stopped
+
+  # 测试数据生产者（可选）
+  test-producer:
+    image: confluentinc/cp-kafka:7.4.0
+    container_name: test-producer
+    depends_on:
+      - kafka
+    command: |
+      bash -c "
+        echo '等待Kafka启动...'
+        sleep 30
+        
+        echo '创建主题...'
+        kafka-topics --bootstrap-server kafka:29092 --create --topic water_quality_data --partitions 1 --replication-factor 1 || true
+        kafka-topics --bootstrap-server kafka:29092 --create --topic dust_data --partitions 1 --replication-factor 1 || true
+        kafka-topics --bootstrap-server kafka:29092 --create --topic water_prediction_results --partitions 1 --replication-factor 1 || true
+        kafka-topics --bootstrap-server kafka:29092 --create --topic dust_prediction_results --partitions 1 --replication-factor 1 || true
+        
+        echo '主题创建完成'
+      "

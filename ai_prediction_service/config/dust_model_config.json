@@ -1,0 +1,7 @@
+{
+  "target_columns": ["PM2.5（ug/m3）", "PM10（ug/m3）", "TSP（ug/m3）"],
+  "feature_columns": ["温度（℃）", "湿度（%RH）", "气压（hPa）", "风速（ m/s）", "风向（°）"],
+  "threshold": 0.03,
+  "train_ratio": 0.8,
+  "random_state": 42
+}

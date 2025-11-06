@@ -1,0 +1,7 @@
+final_solution：只给5个目标数据做了特征工程
+
+smart_forward_prediction：加上前序数据的特征工程（只取相关性高的）
+
+hyperparameter_search_smart：前序基础上做超参搜索
+
+forward_nas_solution：应用搜索结果 ————最终采用的方案

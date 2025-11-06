@@ -1,0 +1,54 @@
+{
+  "optimized_configs": {
+    "COD": {
+      "sequence_length": 14,
+      "hidden_size": 128,
+      "num_layers": 1,
+      "dropout": 0.5,
+      "learning_rate": 0.001,
+      "batch_size": 8,
+      "weight_decay": 0.001,
+      "scaler_type": "robust"
+    },
+    "PH": {
+      "sequence_length": 7,
+      "hidden_size": 96,
+      "num_layers": 3,
+      "dropout": 0.3,
+      "learning_rate": 0.005,
+      "batch_size": 32,
+      "weight_decay": 0.001,
+      "scaler_type": "standard"
+    },
+    "氨氮": {
+      "sequence_length": 12,
+      "hidden_size": 96,
+      "num_layers": 1,
+      "dropout": 0.5,
+      "learning_rate": 0.001,
+      "batch_size": 8,
+      "weight_decay": 0.001,
+      "scaler_type": "standard"
+    },
+    "NTU": {
+      "sequence_length": 21,
+      "hidden_size": 256,
+      "num_layers": 1,
+      "dropout": 0.3,
+      "learning_rate": 0.001,
+      "batch_size": 32,
+      "weight_decay": 0.001,
+      "scaler_type": "standard"
+    },
+    "电导率": {
+      "sequence_length": 14,
+      "hidden_size": 96,
+      "num_layers": 3,
+      "dropout": 0.1,
+      "learning_rate": 0.002,
+      "batch_size": 8,
+      "weight_decay": 0.001,
+      "scaler_type": "standard"
+    }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "baseline_configs": {
+    "PM2.5（ug/m3）": {
+      "model_type": "LSTM",
+      "sequence_length": 3,
+      "hidden_size": 16,
+      "num_layers": 1,
+      "dropout": 0.2,
+      "learning_rate": 0.01,
+      "batch_size": 4,
+      "weight_decay": 0.0001,
+      "epochs": 50,
+      "patience": 10,
+      "clip_grad_norm": 1.0,
+      "scaler_type": "robust"
+    },
+    "PM10（ug/m3）": {
+      "model_type": "LSTM",
+      "sequence_length": 3,
+      "hidden_size": 16,
+      "num_layers": 1,
+      "dropout": 0.2,
+      "learning_rate": 0.01,
+      "batch_size": 4,
+      "weight_decay": 0.0001,
+      "epochs": 50,
+      "patience": 10,
+      "clip_grad_norm": 1.0,
+      "scaler_type": "robust"
+    },
+    "TSP（ug/m3）": {
+      "model_type": "LSTM",
+      "sequence_length": 3,
+      "hidden_size": 16,
+      "num_layers": 1,
+      "dropout": 0.2,
+      "learning_rate": 0.01,
+      "batch_size": 4,
+      "weight_decay": 0.0001,
+      "epochs": 50,
+      "patience": 10,
+      "clip_grad_norm": 1.0,
+      "scaler_type": "robust"
+    }
+  },
+  "optimized_configs": {
+    "PM2.5（ug/m3）": {
+      "model_type": "Lasso",
+      "alpha": 0.1,
+      "sequence_length": 3,
+      "scaler_type": "robust"
+    },
+    "PM10（ug/m3）": {
+      "model_type": "GradientBoosting",
+      "n_estimators": 100,
+      "max_depth": 5,
+      "learning_rate": 0.1,
+      "sequence_length": 3,
+      "scaler_type": "robust"
+    },
+    "TSP（ug/m3）": {
+      "model_type": "Lasso",
+      "alpha": 1.0,
+      "sequence_length": 3,
+      "scaler_type": "robust"
+    }
+  },
+  "hyperparameter_search_configs": {
+    "PM2.5（ug/m3）": {
+      "model_type": "Lasso",
+      "alpha": 0.1,
+      "sequence_length": 3,
+      "scaler_type": "robust"
+    },
+    "PM10（ug/m3）": {
+      "model_type": "LSTM",
+      "sequence_length": 4,
+      "hidden_size": 32,
+      "num_layers": 1,
+      "dropout": 0.3,
+      "learning_rate": 0.02,
+      "batch_size": 4,
+      "weight_decay": 0.0001,
+      "epochs": 50,
+      "patience": 15,
+      "clip_grad_norm": 1.0,
+      "scaler_type": "robust"
+    },
+    "TSP（ug/m3）": {
+      "model_type": "Lasso",
+      "alpha": 1.0,
+      "sequence_length": 3,
+      "scaler_type": "robust"
+    }
+  },
+  "enhanced_search_configs": {
+    "PM2.5（ug/m3）": {
+      "model_type": "Ridge",
+      "alpha": 100.0,
+      "sequence_length": 3,
+      "scaler_type": "robust"
+    },
+    "PM10（ug/m3）": {
+      "model_type": "XGBoost",
+      "n_estimators": 100,
+      "max_depth": 3,
+      "learning_rate": 0.1,
+      "sequence_length": 3,
+      "scaler_type": "robust"
+    },
+    "TSP（ug/m3）": {
+      "model_type": "Lasso",
+      "alpha": 0.5,
+      "sequence_length": 3,
+      "scaler_type": "robust"
+    }
+  },
+  "common_params": {
+    "target_columns": ["PM2.5（ug/m3）", "PM10（ug/m3）", "TSP（ug/m3）"],
+    "feature_columns": ["温度（℃）", "湿度（%RH）", "气压（hPa）", "风速（ m/s）", "风向（°）"],
+    "train_ratio": 0.8,
+    "random_state": 42,
+    "device": "auto"
+  }
+}

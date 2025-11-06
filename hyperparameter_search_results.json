@@ -1,0 +1,1827 @@
+{
+  "best_results": {
+    "COD": {
+      "mse": 1.1363636091109799,
+      "mae": 0.49849823132638005,
+      "mape": 17.241459536470607,
+      "correlation": 0.5544952411558175,
+      "val_loss": 0.2569887265563011,
+      "config": {
+        "sequence_length": 14,
+        "hidden_size": 128,
+        "num_layers": 1,
+        "dropout": 0.5,
+        "learning_rate": 0.001,
+        "batch_size": 8,
+        "weight_decay": 0.001,
+        "scaler_type": "robust"
+      }
+    },
+    "PH": {
+      "mse": 0.05212563039940691,
+      "mae": 0.1594873690423165,
+      "mape": 2.0046599342374063,
+      "correlation": 0.8157632335077976,
+      "val_loss": 0.3376240074634552,
+      "config": {
+        "sequence_length": 7,
+        "hidden_size": 96,
+        "num_layers": 3,
+        "dropout": 0.3,
+        "learning_rate": 0.005,
+        "batch_size": 32,
+        "weight_decay": 0.001,
+        "scaler_type": "standard"
+      }
+    },
+    "氨氮": {
+      "mse": 0.0045810373803660265,
+      "mae": 0.043483560813797846,
+      "mape": 9.001599062533696,
+      "correlation": 0.7875092073505927,
+      "val_loss": 0.4218729231506586,
+      "config": {
+        "sequence_length": 12,
+        "hidden_size": 96,
+        "num_layers": 1,
+        "dropout": 0.5,
+        "learning_rate": 0.001,
+        "batch_size": 8,
+        "weight_decay": 0.001,
+        "scaler_type": "standard"
+      }
+    },
+    "NTU": {
+      "mse": 0.6718034166295326,
+      "mae": 0.5779611934963454,
+      "mape": 47.22481185107437,
+      "correlation": 0.8382464641057908,
+      "val_loss": 1.5609014108777046,
+      "config": {
+        "sequence_length": 21,
+        "hidden_size": 256,
+        "num_layers": 1,
+        "dropout": 0.3,
+        "learning_rate": 0.001,
+        "batch_size": 32,
+        "weight_decay": 0.001,
+        "scaler_type": "standard"
+      }
+    },
+    "电导率": {
+      "mse": 31720.06925953432,
+      "mae": 121.38338839623236,
+      "mape": 9.013169115186384,
+      "correlation": 0.6198149220592121,
+      "val_loss": 0.24382587324362248,
+      "config": {
+        "sequence_length": 14,
+        "hidden_size": 96,
+        "num_layers": 3,
+        "dropout": 0.1,
+        "learning_rate": 0.002,
+        "batch_size": 8,
+        "weight_decay": 0.001,
+        "scaler_type": "standard"
+      }
+    }
+  },
+  "search_history": [
+    {
+      "target": "COD",
+      "config": {
+        "sequence_length": 21,
+        "hidden_size": 128,
+        "num_layers": 2,
+        "dropout": 0.1,
+        "learning_rate": 0.0005,
+        "batch_size": 8,
+        "weight_decay": 0.0001,
+        "scaler_type": "standard"
+      },
+      "mape": 19.410550258342976,
+      "correlation": 0.35730490910899615,
+      "val_loss": 0.3477141194045544
+    },
+    {
+      "target": "COD",
+      "config": {
+        "sequence_length": 10,
+        "hidden_size": 64,
+        "num_layers": 2,
+        "dropout": 0.4,
+        "learning_rate": 0.002,
+        "batch_size": 16,
+        "weight_decay": 0.001,
+        "scaler_type": "robust"
+      },
+      "mape": 17.41099429419279,
+      "correlation": 0.3434991616527136,
+      "val_loss": 0.34770560916513205
+    },
+    {
+      "target": "COD",
+      "config": {
+        "sequence_length": 10,
+        "hidden_size": 64,
+        "num_layers": 3,
+        "dropout": 0.5,
+        "learning_rate": 0.001,
+        "batch_size": 16,
+        "weight_decay": 0.0001,
+        "scaler_type": "robust"
+      },
+      "mape": 27.781285236575364,
+      "correlation": -0.012337292156959894,
+      "val_loss": 0.6791561283171177
+    },
+    {
+      "target": "COD",
+      "config": {
+        "sequence_length": 10,
+        "hidden_size": 96,
+        "num_layers": 1,
+        "dropout": 0.4,
+        "learning_rate": 0.001,
+        "batch_size": 32,
+        "weight_decay": 0.001,
+        "scaler_type": "robust"
+      },
+      "mape": 18.675992570947983,
+      "correlation": 0.39850883604579435,
+      "val_loss": 0.322969987988472
+    },
+    {
+      "target": "COD",
+      "config": {
+        "sequence_length": 21,
+        "hidden_size": 64,
+        "num_layers": 3,
+        "dropout": 0.4,
+        "learning_rate": 0.001,
+        "batch_size": 8,
+        "weight_decay": 0.0001,
+        "scaler_type": "robust"
+      },
+      "mape": 23.579696769567924,
+      "correlation": -0.06985800324167668,
+      "val_loss": 0.7352493643760681
+    },
+    {
+      "target": "COD",
+      "config": {
+        "sequence_length": 14,
+        "hidden_size": 128,
+        "num_layers": 3,
+        "dropout": 0.1,
+        "learning_rate": 0.002,
+        "batch_size": 32,
+        "weight_decay": 0.0001,
+        "scaler_type": "robust"
+      },
+      "mape": 22.739901090609756,
+      "correlation": 0.14862878992337517,
+      "val_loss": 0.44348014891147614
+    },
+    {
+      "target": "COD",
+      "config": {
+        "sequence_length": 21,
+        "hidden_size": 128,
+        "num_layers": 1,
+        "dropout": 0.1,
+        "learning_rate": 0.001,
+        "batch_size": 16,
+        "weight_decay": 1e-05,
+        "scaler_type": "robust"
+      },
+      "mape": 20.7561539167701,
+      "correlation": 0.2828792124101756,
+      "val_loss": 0.41053536534309387
+    },
+    {
+      "target": "COD",
+      "config": {
+        "sequence_length": 10,
+        "hidden_size": 64,
+        "num_layers": 1,
+        "dropout": 0.3,
+        "learning_rate": 0.001,
+        "batch_size": 32,
+        "weight_decay": 0.0001,
+        "scaler_type": "standard"
+      },
+      "mape": 20.33895237493592,
+      "correlation": 0.11615341783561732,
+      "val_loss": 0.48279956728219986
+    },
+    {
+      "target": "COD",
+      "config": {
+        "sequence_length": 14,
+        "hidden_size": 128,
+        "num_layers": 1,
+        "dropout": 0.5,
+        "learning_rate": 0.001,
+        "batch_size": 8,
+        "weight_decay": 0.001,
+        "scaler_type": "robust"
+      },
+      "mape": 17.241459536470607,
+      "correlation": 0.5544952411558175,
+      "val_loss": 0.2569887265563011
+    },
+    {
+      "target": "COD",
+      "config": {
+        "sequence_length": 14,
+        "hidden_size": 96,
+        "num_layers": 2,
+        "dropout": 0.1,
+        "learning_rate": 0.001,
+        "batch_size": 32,
+        "weight_decay": 1e-05,
+        "scaler_type": "robust"
+      },
+      "mape": 22.448636628024804,
+      "correlation": 0.15342763851463784,
+      "val_loss": 0.4428400695323944
+    },
+    {
+      "target": "COD",
+      "config": {
+        "sequence_length": 10,
+        "hidden_size": 64,
+        "num_layers": 2,
+        "dropout": 0.3,
+        "learning_rate": 0.0005,
+        "batch_size": 16,
+        "weight_decay": 0.0001,
+        "scaler_type": "standard"
+      },
+      "mape": 30.13468787699382,
+      "correlation": -0.016355384574980973,
+      "val_loss": 0.5134038273245096
+    },
+    {
+      "target": "COD",
+      "config": {
+        "sequence_length": 14,
+        "hidden_size": 96,
+        "num_layers": 3,
+        "dropout": 0.5,
+        "learning_rate": 0.0005,
+        "batch_size": 8,
+        "weight_decay": 0.0001,
+        "scaler_type": "standard"
+      },
+      "mape": 21.813673289739697,
+      "correlation": -0.0569806597965018,
+      "val_loss": 0.6808016882278025
+    },
+    {
+      "target": "COD",
+      "config": {
+        "sequence_length": 21,
+        "hidden_size": 96,
+        "num_layers": 1,
+        "dropout": 0.1,
+        "learning_rate": 0.001,
+        "batch_size": 16,
+        "weight_decay": 0.0001,
+        "scaler_type": "standard"
+      },
+      "mape": 21.630021298855855,
+      "correlation": 0.1660662387633838,
+      "val_loss": 0.3547639446333051
+    },
+    {
+      "target": "COD",
+      "config": {
+        "sequence_length": 14,
+        "hidden_size": 96,
+        "num_layers": 3,
+        "dropout": 0.2,
+        "learning_rate": 0.001,
+        "batch_size": 8,
+        "weight_decay": 0.0001,
+        "scaler_type": "robust"
+      },
+      "mape": 21.10615418453191,
+      "correlation": 0.1410565515374244,
+      "val_loss": 0.6066958631854504
+    },
+    {
+      "target": "COD",
+      "config": {
+        "sequence_length": 14,
+        "hidden_size": 128,
+        "num_layers": 1,
+        "dropout": 0.2,
+        "learning_rate": 0.0005,
+        "batch_size": 32,
+        "weight_decay": 0.001,
+        "scaler_type": "standard"
+      },
+      "mape": 23.619631309583784,
+      "correlation": 0.18203647804960021,
+      "val_loss": 0.3744458742439747
+    },
+    {
+      "target": "COD",
+      "config": {
+        "sequence_length": 10,
+        "hidden_size": 128,
+        "num_layers": 1,
+        "dropout": 0.1,
+        "learning_rate": 0.002,
+        "batch_size": 32,
+        "weight_decay": 0.001,
+        "scaler_type": "standard"
+      },
+      "mape": 20.5358681274228,
+      "correlation": 0.3037040243908602,
+      "val_loss": 0.3664926439523697
+    },
+    {
+      "target": "COD",
+      "config": {
+        "sequence_length": 14,
+        "hidden_size": 64,
+        "num_layers": 3,
+        "dropout": 0.1,
+        "learning_rate": 0.002,
+        "batch_size": 8,
+        "weight_decay": 0.0001,
+        "scaler_type": "robust"
+      },
+      "mape": 21.627920930240105,
+      "correlation": 0.15577333426771597,
+      "val_loss": 0.566683470737189
+    },
+    {
+      "target": "COD",
+      "config": {
+        "sequence_length": 21,
+        "hidden_size": 64,
+        "num_layers": 3,
+        "dropout": 0.1,
+        "learning_rate": 0.002,
+        "batch_size": 32,
+        "weight_decay": 0.0001,
+        "scaler_type": "standard"
+      },
+      "mape": 20.64226130481735,
+      "correlation": 0.12298448661557047,
+      "val_loss": 0.671863317489624
+    },
+    {
+      "target": "COD",
+      "config": {
+        "sequence_length": 21,
+        "hidden_size": 128,
+        "num_layers": 2,
+        "dropout": 0.2,
+        "learning_rate": 0.001,
+        "batch_size": 16,
+        "weight_decay": 0.001,
+        "scaler_type": "standard"
+      },
+      "mape": 19.249895363464365,
+      "correlation": 0.49208708005630797,
+      "val_loss": 0.261483708396554
+    },
+    {
+      "target": "COD",
+      "config": {
+        "sequence_length": 21,
+        "hidden_size": 64,
+        "num_layers": 1,
+        "dropout": 0.5,
+        "learning_rate": 0.001,
+        "batch_size": 8,
+        "weight_decay": 0.0001,
+        "scaler_type": "robust"
+      },
+      "mape": 20.20744183832621,
+      "correlation": 0.28467728740681353,
+      "val_loss": 0.4469958206017812
+    },
+    {
+      "target": "PH",
+      "config": {
+        "sequence_length": 7,
+        "hidden_size": 64,
+        "num_layers": 2,
+        "dropout": 0.4,
+        "learning_rate": 0.001,
+        "batch_size": 8,
+        "weight_decay": 1e-05,
+        "scaler_type": "standard"
+      },
+      "mape": 3.2114014937139004,
+      "correlation": 0.5457373242313,
+      "val_loss": 0.6602304183384952
+    },
+    {
+      "target": "PH",
+      "config": {
+        "sequence_length": 5,
+        "hidden_size": 32,
+        "num_layers": 2,
+        "dropout": 0.2,
+        "learning_rate": 0.002,
+        "batch_size": 8,
+        "weight_decay": 0.0001,
+        "scaler_type": "standard"
+      },
+      "mape": 3.1333877523841527,
+      "correlation": 0.43172232702511676,
+      "val_loss": 0.7466241007342058
+    },
+    {
+      "target": "PH",
+      "config": {
+        "sequence_length": 10,
+        "hidden_size": 64,
+        "num_layers": 1,
+        "dropout": 0.2,
+        "learning_rate": 0.001,
+        "batch_size": 16,
+        "weight_decay": 0.001,
+        "scaler_type": "robust"
+      },
+      "mape": 2.942911035234247,
+      "correlation": 0.5608555303569769,
+      "val_loss": 0.7347361203283072
+    },
+    {
+      "target": "PH",
+      "config": {
+        "sequence_length": 5,
+        "hidden_size": 64,
+        "num_layers": 2,
+        "dropout": 0.5,
+        "learning_rate": 0.002,
+        "batch_size": 16,
+        "weight_decay": 1e-05,
+        "scaler_type": "standard"
+      },
+      "mape": 3.710375319854538,
+      "correlation": 0.31555804407364146,
+      "val_loss": 0.9331640832953982
+    },
+    {
+      "target": "PH",
+      "config": {
+        "sequence_length": 7,
+        "hidden_size": 64,
+        "num_layers": 2,
+        "dropout": 0.1,
+        "learning_rate": 0.001,
+        "batch_size": 32,
+        "weight_decay": 1e-05,
+        "scaler_type": "standard"
+      },
+      "mape": 4.697273992920027,
+      "correlation": 0.21956343121439414,
+      "val_loss": 0.7879643648862839
+    },
+    {
+      "target": "PH",
+      "config": {
+        "sequence_length": 5,
+        "hidden_size": 64,
+        "num_layers": 2,
+        "dropout": 0.5,
+        "learning_rate": 0.002,
+        "batch_size": 32,
+        "weight_decay": 0.001,
+        "scaler_type": "robust"
+      },
+      "mape": 4.086762598975505,
+      "correlation": 0.18526707008569243,
+      "val_loss": 1.3139595627784728
+    },
+    {
+      "target": "PH",
+      "config": {
+        "sequence_length": 5,
+        "hidden_size": 32,
+        "num_layers": 3,
+        "dropout": 0.4,
+        "learning_rate": 0.002,
+        "batch_size": 8,
+        "weight_decay": 1e-05,
+        "scaler_type": "standard"
+      },
+      "mape": 4.24004339007547,
+      "correlation": -0.0004728349222705608,
+      "val_loss": 0.9802036653546726
+    },
+    {
+      "target": "PH",
+      "config": {
+        "sequence_length": 7,
+        "hidden_size": 96,
+        "num_layers": 3,
+        "dropout": 0.3,
+        "learning_rate": 0.005,
+        "batch_size": 32,
+        "weight_decay": 0.001,
+        "scaler_type": "standard"
+      },
+      "mape": 2.0046599342374063,
+      "correlation": 0.8157632335077976,
+      "val_loss": 0.3376240074634552
+    },
+    {
+      "target": "PH",
+      "config": {
+        "sequence_length": 7,
+        "hidden_size": 96,
+        "num_layers": 3,
+        "dropout": 0.4,
+        "learning_rate": 0.001,
+        "batch_size": 16,
+        "weight_decay": 0.0001,
+        "scaler_type": "standard"
+      },
+      "mape": 4.165504688305151,
+      "correlation": 0.09840710748545468,
+      "val_loss": 0.9078876317168275
+    },
+    {
+      "target": "PH",
+      "config": {
+        "sequence_length": 7,
+        "hidden_size": 64,
+        "num_layers": 2,
+        "dropout": 0.5,
+        "learning_rate": 0.001,
+        "batch_size": 8,
+        "weight_decay": 0.0001,
+        "scaler_type": "standard"
+      },
+      "mape": 2.8688495449410527,
+      "correlation": 0.6068187899327603,
+      "val_loss": 0.6438522097818992
+    },
+    {
+      "target": "PH",
+      "config": {
+        "sequence_length": 10,
+        "hidden_size": 96,
+        "num_layers": 1,
+        "dropout": 0.1,
+        "learning_rate": 0.002,
+        "batch_size": 16,
+        "weight_decay": 0.0001,
+        "scaler_type": "robust"
+      },
+      "mape": 3.225204044505306,
+      "correlation": 0.4545545597558872,
+      "val_loss": 0.7661954574286938
+    },
+    {
+      "target": "PH",
+      "config": {
+        "sequence_length": 10,
+        "hidden_size": 96,
+        "num_layers": 2,
+        "dropout": 0.3,
+        "learning_rate": 0.002,
+        "batch_size": 8,
+        "weight_decay": 0.0001,
+        "scaler_type": "standard"
+      },
+      "mape": 2.9060898879966963,
+      "correlation": 0.644402663234341,
+      "val_loss": 0.6389514524489641
+    },
+    {
+      "target": "PH",
+      "config": {
+        "sequence_length": 7,
+        "hidden_size": 64,
+        "num_layers": 1,
+        "dropout": 0.3,
+        "learning_rate": 0.005,
+        "batch_size": 16,
+        "weight_decay": 1e-05,
+        "scaler_type": "robust"
+      },
+      "mape": 3.5005756077259877,
+      "correlation": 0.3429573933838259,
+      "val_loss": 0.6643478270206187
+    },
+    {
+      "target": "PH",
+      "config": {
+        "sequence_length": 5,
+        "hidden_size": 64,
+        "num_layers": 3,
+        "dropout": 0.5,
+        "learning_rate": 0.002,
+        "batch_size": 8,
+        "weight_decay": 0.001,
+        "scaler_type": "standard"
+      },
+      "mape": 2.1665473443663985,
+      "correlation": 0.7568527779511109,
+      "val_loss": 0.422103473368813
+    },
+    {
+      "target": "PH",
+      "config": {
+        "sequence_length": 7,
+        "hidden_size": 32,
+        "num_layers": 3,
+        "dropout": 0.4,
+        "learning_rate": 0.001,
+        "batch_size": 8,
+        "weight_decay": 0.0001,
+        "scaler_type": "standard"
+      },
+      "mape": 3.9193484580851297,
+      "correlation": 0.18086790328838556,
+      "val_loss": 0.9709058024591821
+    },
+    {
+      "target": "PH",
+      "config": {
+        "sequence_length": 10,
+        "hidden_size": 32,
+        "num_layers": 3,
+        "dropout": 0.1,
+        "learning_rate": 0.002,
+        "batch_size": 16,
+        "weight_decay": 1e-05,
+        "scaler_type": "standard"
+      },
+      "mape": 3.9432987955209096,
+      "correlation": 0.2660588402707091,
+      "val_loss": 0.9902017153799534
+    },
+    {
+      "target": "PH",
+      "config": {
+        "sequence_length": 10,
+        "hidden_size": 64,
+        "num_layers": 2,
+        "dropout": 0.5,
+        "learning_rate": 0.005,
+        "batch_size": 8,
+        "weight_decay": 1e-05,
+        "scaler_type": "robust"
+      },
+      "mape": 3.5533228078304844,
+      "correlation": 0.34538941356450203,
+      "val_loss": 0.8916077129542828
+    },
+    {
+      "target": "PH",
+      "config": {
+        "sequence_length": 10,
+        "hidden_size": 32,
+        "num_layers": 2,
+        "dropout": 0.4,
+        "learning_rate": 0.001,
+        "batch_size": 16,
+        "weight_decay": 0.0001,
+        "scaler_type": "standard"
+      },
+      "mape": 2.997975427204277,
+      "correlation": 0.610576292530879,
+      "val_loss": 0.7389022465795279
+    },
+    {
+      "target": "PH",
+      "config": {
+        "sequence_length": 10,
+        "hidden_size": 96,
+        "num_layers": 2,
+        "dropout": 0.4,
+        "learning_rate": 0.001,
+        "batch_size": 8,
+        "weight_decay": 0.001,
+        "scaler_type": "robust"
+      },
+      "mape": 2.2343249563392398,
+      "correlation": 0.7368380896632974,
+      "val_loss": 0.5756586864590645
+    },
+    {
+      "target": "PH",
+      "config": {
+        "sequence_length": 5,
+        "hidden_size": 96,
+        "num_layers": 3,
+        "dropout": 0.4,
+        "learning_rate": 0.001,
+        "batch_size": 32,
+        "weight_decay": 0.0001,
+        "scaler_type": "standard"
+      },
+      "mape": 4.3137684629029405,
+      "correlation": 0.001623165688254533,
+      "val_loss": 1.3310705602169037
+    },
+    {
+      "target": "氨氮",
+      "config": {
+        "sequence_length": 14,
+        "hidden_size": 64,
+        "num_layers": 2,
+        "dropout": 0.4,
+        "learning_rate": 0.002,
+        "batch_size": 16,
+        "weight_decay": 0.001,
+        "scaler_type": "robust"
+      },
+      "mape": 12.360880758547431,
+      "correlation": 0.6451403437612445,
+      "val_loss": 0.8057472407817841
+    },
+    {
+      "target": "氨氮",
+      "config": {
+        "sequence_length": 7,
+        "hidden_size": 64,
+        "num_layers": 3,
+        "dropout": 0.2,
+        "learning_rate": 0.002,
+        "batch_size": 32,
+        "weight_decay": 0.001,
+        "scaler_type": "robust"
+      },
+      "mape": 19.330653007042862,
+      "correlation": -0.13005183143292287,
+      "val_loss": 1.1398470222949981
+    },
+    {
+      "target": "氨氮",
+      "config": {
+        "sequence_length": 12,
+        "hidden_size": 96,
+        "num_layers": 3,
+        "dropout": 0.3,
+        "learning_rate": 0.002,
+        "batch_size": 16,
+        "weight_decay": 0.0001,
+        "scaler_type": "standard"
+      },
+      "mape": 14.943289070137972,
+      "correlation": 0.33978430870594156,
+      "val_loss": 0.9822867810726166
+    },
+    {
+      "target": "氨氮",
+      "config": {
+        "sequence_length": 12,
+        "hidden_size": 128,
+        "num_layers": 1,
+        "dropout": 0.2,
+        "learning_rate": 0.0015,
+        "batch_size": 32,
+        "weight_decay": 1e-05,
+        "scaler_type": "standard"
+      },
+      "mape": 11.309792268356242,
+      "correlation": 0.6463318626127219,
+      "val_loss": 0.6884451732039452
+    },
+    {
+      "target": "氨氮",
+      "config": {
+        "sequence_length": 14,
+        "hidden_size": 96,
+        "num_layers": 2,
+        "dropout": 0.5,
+        "learning_rate": 0.002,
+        "batch_size": 16,
+        "weight_decay": 1e-05,
+        "scaler_type": "robust"
+      },
+      "mape": 14.142963587949625,
+      "correlation": 0.4420994091137408,
+      "val_loss": 1.0234133005142212
+    },
+    {
+      "target": "氨氮",
+      "config": {
+        "sequence_length": 12,
+        "hidden_size": 96,
+        "num_layers": 1,
+        "dropout": 0.2,
+        "learning_rate": 0.001,
+        "batch_size": 32,
+        "weight_decay": 1e-05,
+        "scaler_type": "robust"
+      },
+      "mape": 13.103430772163119,
+      "correlation": 0.503444435952945,
+      "val_loss": 0.8920062482357025
+    },
+    {
+      "target": "氨氮",
+      "config": {
+        "sequence_length": 7,
+        "hidden_size": 128,
+        "num_layers": 3,
+        "dropout": 0.2,
+        "learning_rate": 0.002,
+        "batch_size": 16,
+        "weight_decay": 0.0001,
+        "scaler_type": "robust"
+      },
+      "mape": 19.323700100400313,
+      "correlation": -0.05222366033053509,
+      "val_loss": 1.1827182471752167
+    },
+    {
+      "target": "氨氮",
+      "config": {
+        "sequence_length": 7,
+        "hidden_size": 96,
+        "num_layers": 3,
+        "dropout": 0.1,
+        "learning_rate": 0.0015,
+        "batch_size": 8,
+        "weight_decay": 0.0001,
+        "scaler_type": "standard"
+      },
+      "mape": 12.903017161883664,
+      "correlation": 0.6076203288049876,
+      "val_loss": 0.7078517368611168
+    },
+    {
+      "target": "氨氮",
+      "config": {
+        "sequence_length": 7,
+        "hidden_size": 96,
+        "num_layers": 1,
+        "dropout": 0.5,
+        "learning_rate": 0.002,
+        "batch_size": 16,
+        "weight_decay": 1e-05,
+        "scaler_type": "robust"
+      },
+      "mape": 13.361445789702486,
+      "correlation": 0.582238761939997,
+      "val_loss": 0.8192091451750861
+    },
+    {
+      "target": "氨氮",
+      "config": {
+        "sequence_length": 12,
+        "hidden_size": 64,
+        "num_layers": 2,
+        "dropout": 0.1,
+        "learning_rate": 0.0015,
+        "batch_size": 16,
+        "weight_decay": 1e-05,
+        "scaler_type": "standard"
+      },
+      "mape": 13.15421641999559,
+      "correlation": 0.5471945307084517,
+      "val_loss": 0.8140732124447823
+    },
+    {
+      "target": "氨氮",
+      "config": {
+        "sequence_length": 14,
+        "hidden_size": 96,
+        "num_layers": 3,
+        "dropout": 0.4,
+        "learning_rate": 0.002,
+        "batch_size": 8,
+        "weight_decay": 1e-05,
+        "scaler_type": "robust"
+      },
+      "mape": 15.24262289400612,
+      "correlation": 0.30504960139999443,
+      "val_loss": 1.1861333660781384
+    },
+    {
+      "target": "氨氮",
+      "config": {
+        "sequence_length": 14,
+        "hidden_size": 96,
+        "num_layers": 1,
+        "dropout": 0.3,
+        "learning_rate": 0.0015,
+        "batch_size": 16,
+        "weight_decay": 0.0001,
+        "scaler_type": "robust"
+      },
+      "mape": 12.589002902810565,
+      "correlation": 0.5885497887877549,
+      "val_loss": 0.7513926140964031
+    },
+    {
+      "target": "氨氮",
+      "config": {
+        "sequence_length": 14,
+        "hidden_size": 64,
+        "num_layers": 3,
+        "dropout": 0.5,
+        "learning_rate": 0.0015,
+        "batch_size": 32,
+        "weight_decay": 0.001,
+        "scaler_type": "standard"
+      },
+      "mape": 17.527780938442415,
+      "correlation": -0.16809678475103393,
+      "val_loss": 1.2411774694919586
+    },
+    {
+      "target": "氨氮",
+      "config": {
+        "sequence_length": 7,
+        "hidden_size": 128,
+        "num_layers": 1,
+        "dropout": 0.3,
+        "learning_rate": 0.001,
+        "batch_size": 32,
+        "weight_decay": 0.0001,
+        "scaler_type": "standard"
+      },
+      "mape": 12.209191883402095,
+      "correlation": 0.6242606583965136,
+      "val_loss": 0.6185326889157295
+    },
+    {
+      "target": "氨氮",
+      "config": {
+        "sequence_length": 7,
+        "hidden_size": 96,
+        "num_layers": 2,
+        "dropout": 0.2,
+        "learning_rate": 0.001,
+        "batch_size": 32,
+        "weight_decay": 1e-05,
+        "scaler_type": "standard"
+      },
+      "mape": 15.701524657718608,
+      "correlation": 0.4390056350203839,
+      "val_loss": 0.942150992155075
+    },
+    {
+      "target": "氨氮",
+      "config": {
+        "sequence_length": 14,
+        "hidden_size": 64,
+        "num_layers": 3,
+        "dropout": 0.2,
+        "learning_rate": 0.0015,
+        "batch_size": 8,
+        "weight_decay": 1e-05,
+        "scaler_type": "robust"
+      },
+      "mape": 18.268695735276346,
+      "correlation": -0.05616499794851436,
+      "val_loss": 1.2206520643085241
+    },
+    {
+      "target": "氨氮",
+      "config": {
+        "sequence_length": 12,
+        "hidden_size": 96,
+        "num_layers": 1,
+        "dropout": 0.5,
+        "learning_rate": 0.001,
+        "batch_size": 8,
+        "weight_decay": 0.001,
+        "scaler_type": "standard"
+      },
+      "mape": 9.001599062533696,
+      "correlation": 0.7875092073505927,
+      "val_loss": 0.4218729231506586
+    },
+    {
+      "target": "氨氮",
+      "config": {
+        "sequence_length": 12,
+        "hidden_size": 64,
+        "num_layers": 3,
+        "dropout": 0.2,
+        "learning_rate": 0.001,
+        "batch_size": 8,
+        "weight_decay": 0.001,
+        "scaler_type": "standard"
+      },
+      "mape": 16.55560136338338,
+      "correlation": 0.10556699912401048,
+      "val_loss": 1.2093884842470288
+    },
+    {
+      "target": "氨氮",
+      "config": {
+        "sequence_length": 14,
+        "hidden_size": 128,
+        "num_layers": 2,
+        "dropout": 0.5,
+        "learning_rate": 0.001,
+        "batch_size": 32,
+        "weight_decay": 0.0001,
+        "scaler_type": "standard"
+      },
+      "mape": 13.229161169614942,
+      "correlation": 0.5610951485006697,
+      "val_loss": 0.8452871888875961
+    },
+    {
+      "target": "氨氮",
+      "config": {
+        "sequence_length": 12,
+        "hidden_size": 96,
+        "num_layers": 1,
+        "dropout": 0.5,
+        "learning_rate": 0.0015,
+        "batch_size": 32,
+        "weight_decay": 0.001,
+        "scaler_type": "robust"
+      },
+      "mape": 12.360092534936417,
+      "correlation": 0.5708162239723655,
+      "val_loss": 0.8549790680408478
+    },
+    {
+      "target": "NTU",
+      "config": {
+        "sequence_length": 14,
+        "hidden_size": 128,
+        "num_layers": 3,
+        "dropout": 0.3,
+        "learning_rate": 0.0001,
+        "batch_size": 32,
+        "weight_decay": 1e-05,
+        "scaler_type": "robust"
+      },
+      "mape": 69.40389085205267,
+      "correlation": 0.08512320714470153,
+      "val_loss": 4.331464663147926
+    },
+    {
+      "target": "NTU",
+      "config": {
+        "sequence_length": 14,
+        "hidden_size": 128,
+        "num_layers": 2,
+        "dropout": 0.1,
+        "learning_rate": 0.0001,
+        "batch_size": 32,
+        "weight_decay": 1e-05,
+        "scaler_type": "robust"
+      },
+      "mape": 69.00401130315193,
+      "correlation": 0.03146768063435271,
+      "val_loss": 4.317447818815708
+    },
+    {
+      "target": "NTU",
+      "config": {
+        "sequence_length": 14,
+        "hidden_size": 256,
+        "num_layers": 1,
+        "dropout": 0.5,
+        "learning_rate": 0.0005,
+        "batch_size": 32,
+        "weight_decay": 0.0001,
+        "scaler_type": "robust"
+      },
+      "mape": 67.60089239931429,
+      "correlation": 0.4388554920914725,
+      "val_loss": 2.7547743692994118
+    },
+    {
+      "target": "NTU",
+      "config": {
+        "sequence_length": 28,
+        "hidden_size": 256,
+        "num_layers": 2,
+        "dropout": 0.2,
+        "learning_rate": 0.001,
+        "batch_size": 8,
+        "weight_decay": 1e-05,
+        "scaler_type": "standard"
+      },
+      "mape": 61.157647682884885,
+      "correlation": 0.5278629467278596,
+      "val_loss": 2.844999586897237
+    },
+    {
+      "target": "NTU",
+      "config": {
+        "sequence_length": 21,
+        "hidden_size": 512,
+        "num_layers": 1,
+        "dropout": 0.5,
+        "learning_rate": 0.0001,
+        "batch_size": 8,
+        "weight_decay": 0.001,
+        "scaler_type": "robust"
+      },
+      "mape": 59.66059008658805,
+      "correlation": 0.7436217420735792,
+      "val_loss": 1.706921005745729
+    },
+    {
+      "target": "NTU",
+      "config": {
+        "sequence_length": 14,
+        "hidden_size": 256,
+        "num_layers": 3,
+        "dropout": 0.3,
+        "learning_rate": 0.001,
+        "batch_size": 16,
+        "weight_decay": 0.001,
+        "scaler_type": "robust"
+      },
+      "mape": 56.231160832814965,
+      "correlation": 0.718534414653148,
+      "val_loss": 1.9102273266762495
+    },
+    {
+      "target": "NTU",
+      "config": {
+        "sequence_length": 14,
+        "hidden_size": 128,
+        "num_layers": 2,
+        "dropout": 0.1,
+        "learning_rate": 0.001,
+        "batch_size": 32,
+        "weight_decay": 1e-05,
+        "scaler_type": "robust"
+      },
+      "mape": 68.70040383182653,
+      "correlation": 0.2642888131416197,
+      "val_loss": 3.6047782003879547
+    },
+    {
+      "target": "NTU",
+      "config": {
+        "sequence_length": 21,
+        "hidden_size": 128,
+        "num_layers": 3,
+        "dropout": 0.5,
+        "learning_rate": 0.0005,
+        "batch_size": 16,
+        "weight_decay": 0.001,
+        "scaler_type": "robust"
+      },
+      "mape": 62.752641772070895,
+      "correlation": -0.023848206331595165,
+      "val_loss": 4.288619019091129
+    },
+    {
+      "target": "NTU",
+      "config": {
+        "sequence_length": 14,
+        "hidden_size": 512,
+        "num_layers": 1,
+        "dropout": 0.5,
+        "learning_rate": 0.0005,
+        "batch_size": 16,
+        "weight_decay": 0.0001,
+        "scaler_type": "robust"
+      },
+      "mape": 64.45528030850646,
+      "correlation": 0.6294759479978146,
+      "val_loss": 2.1930325776338577
+    },
+    {
+      "target": "NTU",
+      "config": {
+        "sequence_length": 21,
+        "hidden_size": 256,
+        "num_layers": 1,
+        "dropout": 0.3,
+        "learning_rate": 0.001,
+        "batch_size": 32,
+        "weight_decay": 0.001,
+        "scaler_type": "standard"
+      },
+      "mape": 47.22481185107437,
+      "correlation": 0.8382464641057908,
+      "val_loss": 1.5609014108777046
+    },
+    {
+      "target": "NTU",
+      "config": {
+        "sequence_length": 21,
+        "hidden_size": 128,
+        "num_layers": 2,
+        "dropout": 0.2,
+        "learning_rate": 0.0001,
+        "batch_size": 16,
+        "weight_decay": 1e-05,
+        "scaler_type": "robust"
+      },
+      "mape": 69.73063617566649,
+      "correlation": 0.01111947808277406,
+      "val_loss": 4.269298434257507
+    },
+    {
+      "target": "NTU",
+      "config": {
+        "sequence_length": 14,
+        "hidden_size": 128,
+        "num_layers": 1,
+        "dropout": 0.5,
+        "learning_rate": 0.0005,
+        "batch_size": 16,
+        "weight_decay": 0.001,
+        "scaler_type": "standard"
+      },
+      "mape": 53.054594605456295,
+      "correlation": 0.7261572126261653,
+      "val_loss": 2.076669020578265
+    },
+    {
+      "target": "NTU",
+      "config": {
+        "sequence_length": 21,
+        "hidden_size": 128,
+        "num_layers": 3,
+        "dropout": 0.5,
+        "learning_rate": 0.001,
+        "batch_size": 8,
+        "weight_decay": 0.001,
+        "scaler_type": "robust"
+      },
+      "mape": 65.32927681224963,
+      "correlation": -0.005084398761403529,
+      "val_loss": 4.566156814495723
+    },
+    {
+      "target": "NTU",
+      "config": {
+        "sequence_length": 28,
+        "hidden_size": 256,
+        "num_layers": 3,
+        "dropout": 0.5,
+        "learning_rate": 0.001,
+        "batch_size": 8,
+        "weight_decay": 0.0001,
+        "scaler_type": "standard"
+      },
+      "mape": 67.09402627255,
+      "correlation": 0.2005630420139643,
+      "val_loss": 3.155439249106816
+    },
+    {
+      "target": "NTU",
+      "config": {
+        "sequence_length": 28,
+        "hidden_size": 512,
+        "num_layers": 3,
+        "dropout": 0.4,
+        "learning_rate": 0.0005,
+        "batch_size": 8,
+        "weight_decay": 0.001,
+        "scaler_type": "robust"
+      },
+      "mape": 56.6659525407586,
+      "correlation": 0.7643354785356341,
+      "val_loss": 1.8283676228352956
+    },
+    {
+      "target": "NTU",
+      "config": {
+        "sequence_length": 21,
+        "hidden_size": 512,
+        "num_layers": 1,
+        "dropout": 0.1,
+        "learning_rate": 0.0001,
+        "batch_size": 16,
+        "weight_decay": 0.0001,
+        "scaler_type": "standard"
+      },
+      "mape": 60.702263742259056,
+      "correlation": 0.5975988809696752,
+      "val_loss": 2.4386353865265846
+    },
+    {
+      "target": "NTU",
+      "config": {
+        "sequence_length": 21,
+        "hidden_size": 512,
+        "num_layers": 2,
+        "dropout": 0.2,
+        "learning_rate": 0.0005,
+        "batch_size": 32,
+        "weight_decay": 1e-05,
+        "scaler_type": "standard"
+      },
+      "mape": 61.90593241546619,
+      "correlation": 0.429479517549926,
+      "val_loss": 2.9167300388216972
+    },
+    {
+      "target": "NTU",
+      "config": {
+        "sequence_length": 14,
+        "hidden_size": 256,
+        "num_layers": 2,
+        "dropout": 0.4,
+        "learning_rate": 0.0005,
+        "batch_size": 8,
+        "weight_decay": 1e-05,
+        "scaler_type": "robust"
+      },
+      "mape": 69.61094396659475,
+      "correlation": 0.170626965987039,
+      "val_loss": 3.3701660502701998
+    },
+    {
+      "target": "NTU",
+      "config": {
+        "sequence_length": 14,
+        "hidden_size": 256,
+        "num_layers": 2,
+        "dropout": 0.1,
+        "learning_rate": 0.0001,
+        "batch_size": 8,
+        "weight_decay": 0.0001,
+        "scaler_type": "standard"
+      },
+      "mape": 60.89888855183357,
+      "correlation": 0.0942505688723512,
+      "val_loss": 4.340968456119299
+    },
+    {
+      "target": "NTU",
+      "config": {
+        "sequence_length": 21,
+        "hidden_size": 128,
+        "num_layers": 2,
+        "dropout": 0.1,
+        "learning_rate": 0.0001,
+        "batch_size": 16,
+        "weight_decay": 0.0001,
+        "scaler_type": "standard"
+      },
+      "mape": 67.17611876990087,
+      "correlation": 0.09331834337659446,
+      "val_loss": 4.282574459910393
+    },
+    {
+      "target": "电导率",
+      "config": {
+        "sequence_length": 21,
+        "hidden_size": 64,
+        "num_layers": 1,
+        "dropout": 0.1,
+        "learning_rate": 0.0005,
+        "batch_size": 8,
+        "weight_decay": 0.0001,
+        "scaler_type": "standard"
+      },
+      "mape": 16.45921811064861,
+      "correlation": -0.11846295141646154,
+      "val_loss": 0.5754365876317025
+    },
+    {
+      "target": "电导率",
+      "config": {
+        "sequence_length": 10,
+        "hidden_size": 96,
+        "num_layers": 1,
+        "dropout": 0.4,
+        "learning_rate": 0.002,
+        "batch_size": 8,
+        "weight_decay": 0.001,
+        "scaler_type": "robust"
+      },
+      "mape": 12.89583214608658,
+      "correlation": 0.24973173920852473,
+      "val_loss": 0.4736182978376746
+    },
+    {
+      "target": "电导率",
+      "config": {
+        "sequence_length": 14,
+        "hidden_size": 96,
+        "num_layers": 2,
+        "dropout": 0.1,
+        "learning_rate": 0.001,
+        "batch_size": 32,
+        "weight_decay": 0.001,
+        "scaler_type": "robust"
+      },
+      "mape": 15.02185166654903,
+      "correlation": -0.02874699100644193,
+      "val_loss": 0.5527290254831314
+    },
+    {
+      "target": "电导率",
+      "config": {
+        "sequence_length": 10,
+        "hidden_size": 96,
+        "num_layers": 2,
+        "dropout": 0.3,
+        "learning_rate": 0.001,
+        "batch_size": 8,
+        "weight_decay": 0.001,
+        "scaler_type": "robust"
+      },
+      "mape": 16.14527668854933,
+      "correlation": 0.0777581248951998,
+      "val_loss": 0.6250323378480971
+    },
+    {
+      "target": "电导率",
+      "config": {
+        "sequence_length": 10,
+        "hidden_size": 128,
+        "num_layers": 1,
+        "dropout": 0.4,
+        "learning_rate": 0.0005,
+        "batch_size": 16,
+        "weight_decay": 0.0001,
+        "scaler_type": "robust"
+      },
+      "mape": 17.8782208697612,
+      "correlation": -0.06208825994261596,
+      "val_loss": 0.6009562239050865
+    },
+    {
+      "target": "电导率",
+      "config": {
+        "sequence_length": 21,
+        "hidden_size": 64,
+        "num_layers": 2,
+        "dropout": 0.4,
+        "learning_rate": 0.001,
+        "batch_size": 8,
+        "weight_decay": 0.001,
+        "scaler_type": "robust"
+      },
+      "mape": 16.78182263678075,
+      "correlation": -0.20803674275260603,
+      "val_loss": 0.6195504089196523
+    },
+    {
+      "target": "电导率",
+      "config": {
+        "sequence_length": 10,
+        "hidden_size": 64,
+        "num_layers": 2,
+        "dropout": 0.3,
+        "learning_rate": 0.001,
+        "batch_size": 8,
+        "weight_decay": 0.001,
+        "scaler_type": "robust"
+      },
+      "mape": 14.845182959694284,
+      "correlation": 0.13310215422838445,
+      "val_loss": 0.6795613905414939
+    },
+    {
+      "target": "电导率",
+      "config": {
+        "sequence_length": 21,
+        "hidden_size": 128,
+        "num_layers": 3,
+        "dropout": 0.5,
+        "learning_rate": 0.0005,
+        "batch_size": 16,
+        "weight_decay": 0.0001,
+        "scaler_type": "robust"
+      },
+      "mape": 15.57913704592634,
+      "correlation": -0.004874999705773287,
+      "val_loss": 0.6573625858873129
+    },
+    {
+      "target": "电导率",
+      "config": {
+        "sequence_length": 14,
+        "hidden_size": 64,
+        "num_layers": 1,
+        "dropout": 0.5,
+        "learning_rate": 0.002,
+        "batch_size": 32,
+        "weight_decay": 0.0001,
+        "scaler_type": "standard"
+      },
+      "mape": 15.760961870831828,
+      "correlation": 0.01063109404024254,
+      "val_loss": 0.45406007766723633
+    },
+    {
+      "target": "电导率",
+      "config": {
+        "sequence_length": 10,
+        "hidden_size": 128,
+        "num_layers": 1,
+        "dropout": 0.5,
+        "learning_rate": 0.001,
+        "batch_size": 8,
+        "weight_decay": 0.001,
+        "scaler_type": "robust"
+      },
+      "mape": 13.845678299396786,
+      "correlation": 0.14835782956108193,
+      "val_loss": 0.5401267716661096
+    },
+    {
+      "target": "电导率",
+      "config": {
+        "sequence_length": 10,
+        "hidden_size": 128,
+        "num_layers": 2,
+        "dropout": 0.5,
+        "learning_rate": 0.001,
+        "batch_size": 8,
+        "weight_decay": 1e-05,
+        "scaler_type": "standard"
+      },
+      "mape": 12.958161791847173,
+      "correlation": 0.14618319671614038,
+      "val_loss": 0.5401122528128326
+    },
+    {
+      "target": "电导率",
+      "config": {
+        "sequence_length": 14,
+        "hidden_size": 96,
+        "num_layers": 3,
+        "dropout": 0.1,
+        "learning_rate": 0.002,
+        "batch_size": 8,
+        "weight_decay": 0.001,
+        "scaler_type": "standard"
+      },
+      "mape": 9.013169115186384,
+      "correlation": 0.6198149220592121,
+      "val_loss": 0.24382587324362248
+    },
+    {
+      "target": "电导率",
+      "config": {
+        "sequence_length": 10,
+        "hidden_size": 64,
+        "num_layers": 2,
+        "dropout": 0.2,
+        "learning_rate": 0.0005,
+        "batch_size": 8,
+        "weight_decay": 1e-05,
+        "scaler_type": "standard"
+      },
+      "mape": 17.38743904850583,
+      "correlation": -0.08040871370057691,
+      "val_loss": 0.5737808141857386
+    },
+    {
+      "target": "电导率",
+      "config": {
+        "sequence_length": 10,
+        "hidden_size": 128,
+        "num_layers": 2,
+        "dropout": 0.2,
+        "learning_rate": 0.002,
+        "batch_size": 16,
+        "weight_decay": 0.0001,
+        "scaler_type": "standard"
+      },
+      "mape": 13.196122201587452,
+      "correlation": 0.33509784859863806,
+      "val_loss": 0.47252607718110085
+    },
+    {
+      "target": "电导率",
+      "config": {
+        "sequence_length": 21,
+        "hidden_size": 64,
+        "num_layers": 3,
+        "dropout": 0.2,
+        "learning_rate": 0.002,
+        "batch_size": 8,
+        "weight_decay": 1e-05,
+        "scaler_type": "standard"
+      },
+      "mape": 15.503466861120751,
+      "correlation": 0.04986597419248416,
+      "val_loss": 0.6457015556593736
+    },
+    {
+      "target": "电导率",
+      "config": {
+        "sequence_length": 14,
+        "hidden_size": 96,
+        "num_layers": 2,
+        "dropout": 0.3,
+        "learning_rate": 0.002,
+        "batch_size": 16,
+        "weight_decay": 0.001,
+        "scaler_type": "standard"
+      },
+      "mape": 13.646633100717533,
+      "correlation": 0.21060889914157502,
+      "val_loss": 0.47555136308074
+    },
+    {
+      "target": "电导率",
+      "config": {
+        "sequence_length": 10,
+        "hidden_size": 64,
+        "num_layers": 2,
+        "dropout": 0.1,
+        "learning_rate": 0.0005,
+        "batch_size": 16,
+        "weight_decay": 1e-05,
+        "scaler_type": "robust"
+      },
+      "mape": 18.21726825429807,
+      "correlation": 0.2907279079213461,
+      "val_loss": 0.6279488075524569
+    },
+    {
+      "target": "电导率",
+      "config": {
+        "sequence_length": 21,
+        "hidden_size": 128,
+        "num_layers": 3,
+        "dropout": 0.1,
+        "learning_rate": 0.001,
+        "batch_size": 8,
+        "weight_decay": 0.0001,
+        "scaler_type": "standard"
+      },
+      "mape": 12.484879185763162,
+      "correlation": 0.28039857424304876,
+      "val_loss": 0.5185005674759547
+    },
+    {
+      "target": "电导率",
+      "config": {
+        "sequence_length": 10,
+        "hidden_size": 64,
+        "num_layers": 3,
+        "dropout": 0.2,
+        "learning_rate": 0.002,
+        "batch_size": 16,
+        "weight_decay": 1e-05,
+        "scaler_type": "standard"
+      },
+      "mape": 15.902519750046245,
+      "correlation": -0.04114727887463241,
+      "val_loss": 0.577926890924573
+    },
+    {
+      "target": "电导率",
+      "config": {
+        "sequence_length": 14,
+        "hidden_size": 128,
+        "num_layers": 2,
+        "dropout": 0.5,
+        "learning_rate": 0.001,
+        "batch_size": 32,
+        "weight_decay": 1e-05,
+        "scaler_type": "standard"
+      },
+      "mape": 15.489333443016545,
+      "correlation": -0.15300069930095359,
+      "val_loss": 0.5133912861347198
+    }
+  ],
+  "search_space": {
+    "sequence_length": [
+      7,
+      10,
+      14,
+      21,
+      28
+    ],
+    "hidden_size": [
+      32,
+      64,
+      96,
+      128,
+      256
+    ],
+    "num_layers": [
+      1,
+      2,
+      3
+    ],
+    "dropout": [
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5
+    ],
+    "learning_rate": [
+      0.0001,
+      0.0005,
+      0.001,
+      0.002,
+      0.005
+    ],
+    "batch_size": [
+      8,
+      16,
+      32
+    ],
+    "weight_decay": [
+      1e-05,
+      0.0001,
+      0.001
+    ],
+    "scaler_type": [
+      "standard",
+      "robust"
+    ]
+  },
+  "target_specific_configs": {
+    "COD": {
+      "sequence_length": [
+        10,
+        14,
+        21
+      ],
+      "hidden_size": [
+        64,
+        96,
+        128
+      ],
+      "learning_rate": [
+        0.0005,
+        0.001,
+        0.002
+      ]
+    },
+    "PH": {
+      "sequence_length": [
+        5,
+        7,
+        10
+      ],
+      "hidden_size": [
+        32,
+        64,
+        96
+      ],
+      "learning_rate": [
+        0.001,
+        0.002,
+        0.005
+      ]
+    },
+    "氨氮": {
+      "sequence_length": [
+        7,
+        12,
+        14
+      ],
+      "hidden_size": [
+        64,
+        96,
+        128
+      ],
+      "learning_rate": [
+        0.001,
+        0.0015,
+        0.002
+      ]
+    },
+    "NTU": {
+      "sequence_length": [
+        14,
+        21,
+        28
+      ],
+      "hidden_size": [
+        128,
+        256,
+        512
+      ],
+      "learning_rate": [
+        0.0001,
+        0.0005,
+        0.001
+      ]
+    },
+    "电导率": {
+      "sequence_length": [
+        10,
+        14,
+        21
+      ],
+      "hidden_size": [
+        64,
+        96,
+        128
+      ],
+      "learning_rate": [
+        0.0005,
+        0.001,
+        0.002
+      ]
+    }
+  }
+}

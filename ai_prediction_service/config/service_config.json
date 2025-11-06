@@ -1,0 +1,29 @@
+{
+  "kafka": {
+    "bootstrap_servers": ["localhost:9092"],
+    "consumer": {
+      "water_topic": "water_quality_data",
+      "dust_topic": "dust_data",
+      "group_id": "ai_prediction_service",
+      "auto_offset_reset": "latest"
+    },
+    "producer": {
+      "water_result_topic": "water_prediction_results",
+      "dust_result_topic": "dust_prediction_results"
+    }
+  },
+  "retrain_trigger": {
+    "consecutive_errors": 10,
+    "error_threshold_percent": 20,
+    "min_samples_for_retrain": 100,
+    "retrain_check_interval": 60
+  },
+  "model_paths": {
+    "water": "models/water/",
+    "dust": "models/dust/"
+  },
+  "data_buffer": {
+    "max_size": 10000,
+    "save_interval": 3600
+  }
+}
